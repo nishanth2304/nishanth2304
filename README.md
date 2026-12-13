@@ -30,8 +30,6 @@ Coursework   DSA · OOP · DBMS · Discrete Mathematics
 
 ### `~/projects`
 
-- **`SAKSHI.AI`** *(Team Lead · SIH Track 06)* — Explainable fraud-risk screening concept for MPLADS public-works (`500 works / 15 districts` synthetic eval, `Isolation Forest + XGBoost + SHAP`).
-- **`AI Resume Analyzer`** *(Full-Stack Prototype)* — PDF/DOCX text extraction (`pypdf`, `python-docx`) + FastAPI `/api/analyze-resume` + React/Vite UI.
 - **[`PulseBar`](https://github.com/nishanth2304/PulseBar)** — Ultra-lightweight transparent Windows desktop system monitor overlay (`C#`, `.NET 8`, `Win32/DWM Acrylic`).
 
 ### `~/stats`
